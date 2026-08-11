@@ -1,0 +1,13 @@
+market_unit,metric_name,metric_value,definition
+HOSPITAL,BROAD_TAM,5432,Distinct Facility IDs in the CMS snapshot.
+HOSPITAL,DISTINCT_FACILITY_ID,5432,Distinct Facility ID text identifiers.
+HOSPITAL,DUPLICATE_FACILITY_ROWS,0,Rows above one per Facility ID.
+HOSPITAL,MISSING_FACILITY_ID,0,Rows missing Facility ID.
+HOSPITAL,RULE_BASED_SAM,5366,All US certified hospital types and ownership categories under the approved target definition.
+HOSPITAL,SOURCE_ROWS,5432,Rows in the pinned CMS hospital snapshot.
+PROVIDER,BROAD_TAM,1296739,Distinct valid provider identifiers in the CMS snapshot. This is not all US clinicians.
+PROVIDER,DISTINCT_NPI,1296739,Distinct NPI text identifiers in the source.
+PROVIDER,INVALID_NPI,0,Distinct missing or syntactically invalid NPI identifiers.
+PROVIDER,RULE_BASED_SAM,957274,"US national MD/DO, NP and PA records under the approved target definition; no specialty or activity minimum."
+PROVIDER,SOURCE_ROWS,1296739,Rows in the pinned CMS provider snapshot.
+PROVIDER,VALID_NPI,1296739,Distinct syntactically valid 10 digit NPI identifiers.

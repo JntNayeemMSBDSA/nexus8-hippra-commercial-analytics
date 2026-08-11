@@ -1,0 +1,12 @@
+hospital_type,rating_applicability,hospital_count
+Acute Care - Department of Defense,NOT_AVAILABLE,32
+Acute Care - Veterans Administration,APPLICABLE_REPORTED,112
+Acute Care - Veterans Administration,NOT_AVAILABLE,20
+Acute Care Hospitals,APPLICABLE_REPORTED,2670
+Acute Care Hospitals,NOT_AVAILABLE,445
+Childrens,NOT_AVAILABLE,94
+Critical Access Hospitals,APPLICABLE_REPORTED,400
+Critical Access Hospitals,NOT_AVAILABLE,978
+Long-term,NOT_AVAILABLE,5
+Psychiatric,NOT_AVAILABLE,635
+Rural Emergency Hospital,NOT_AVAILABLE,41

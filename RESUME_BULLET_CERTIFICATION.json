@@ -1,0 +1,82 @@
+{
+  "clauses": [
+    {
+      "clause": "Analyzed 1.3M+ CMS provider records",
+      "evidence": {
+        "columns": 81,
+        "rows": 1296739
+      },
+      "status": "PASS"
+    },
+    {
+      "clause": "Analyzed 5,400+ hospitals",
+      "evidence": {
+        "columns": 38,
+        "rows": 5432
+      },
+      "status": "PASS"
+    },
+    {
+      "clause": "Analysis executed in SQL Server",
+      "evidence": {
+        "completed_sql_scripts": 4,
+        "database": "HippraCommercialAnalytics"
+      },
+      "status": "PASS"
+    },
+    {
+      "clause": "Sized HIPPRA target market by specialty, state, hospital type, and location",
+      "evidence": {
+        "provider_and_hospital_units_separate": true,
+        "tam_sam_som_present": true
+      },
+      "status": "PASS"
+    },
+    {
+      "clause": "Compared pricing and features across Doximity, Figure 1, and Sermo",
+      "evidence": {
+        "dated_external_competitors": 3,
+        "unpublished_prices_preserved_as_null": true
+      },
+      "status": "PASS"
+    },
+    {
+      "clause": "Tested 20+ commercial assumptions",
+      "evidence": {
+        "assumption_count": 38,
+        "synthetic_values_labeled": true
+      },
+      "status": "PASS"
+    },
+    {
+      "clause": "Tested 10 pricing scenarios",
+      "evidence": {
+        "distinct_mechanic_signatures": 10,
+        "scenario_count": 10
+      },
+      "status": "PASS"
+    },
+    {
+      "clause": "Ran three revenue forecasts covering 36 months",
+      "evidence": {
+        "cases": 3,
+        "months_per_combination": 36,
+        "scenario_case_combinations": 30,
+        "summary_rows": 1080
+      },
+      "status": "PASS"
+    }
+  ],
+  "created_at_utc": "2026-08-11T04:55:18+00:00",
+  "protected_inputs_unchanged": {
+    "added": [],
+    "baseline_count": 638,
+    "changed": [],
+    "current_count": 638,
+    "missing": [],
+    "unchanged": true,
+    "verified_at_utc": "2026-08-11T04:55:13+00:00"
+  },
+  "resume_bullet": "Analyzed 1.3M+ CMS provider records and 5,400+ hospitals in SQL Server to size Hippra's target market by specialty, state, hospital type, and location; compared pricing and features across Doximity, Figure 1, and Sermo, and tested 20+ commercial assumptions across 10 pricing scenarios and three revenue forecasts covering 36 months.",
+  "status": "PASS"
+}

@@ -1,0 +1,39 @@
+assumption_id,category,definition,unit,conservative_value,base_value,growth_value,source_type,source_reference,rationale,confidence,effective_date,synthetic_flag
+A001,individual_acquisition,Monthly individual leads at month 1,leads_per_month,500,1000,1800,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Capacity-based starting funnel,LOW,2026-06-30,true
+A002,individual_acquisition,Monthly compound growth in individual leads,rate,0.01,0.03,0.06,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Brackets plausible early commercial growth,LOW,2026-06-30,true
+A003,individual_acquisition,Lead to trial signup rate,rate,0.12,0.20,0.30,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Explicit funnel assumption,LOW,2026-06-30,true
+A004,individual_acquisition,Product trial duration,days,30,30,30,REMEMBERED_INTERNAL,HIPPRA product evidence,Approved reconstruction defines a 30 day trial,MEDIUM,2026-06-30,false
+A005,individual_acquisition,Trial to paid conversion rate,rate,0.08,0.15,0.25,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Unknown company conversion is sensitized,LOW,2026-06-30,true
+A006,individual_retention,Monthly reactivation rate,rate,0.005,0.010,0.015,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Separates returning users from new acquisition,LOW,2026-06-30,true
+A007,individual_retention,Monthly paid subscriber churn,rate,0.060,0.040,0.025,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Major uncertainty tested in sensitivity,LOW,2026-06-30,true
+A008,individual_packaging,Monthly upgrade rate,rate,0.010,0.020,0.040,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Supports plan migration,LOW,2026-06-30,true
+A009,individual_packaging,Monthly downgrade rate,rate,0.030,0.020,0.010,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Supports plan migration,LOW,2026-06-30,true
+A010,individual_packaging,Basic plan mix,share,0.70,0.55,0.40,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Case plan mix; sums to one with A011 and A012,LOW,2026-06-30,true
+A011,individual_packaging,Professional plan mix,share,0.23,0.32,0.38,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Case plan mix; sums to one with A010 and A012,LOW,2026-06-30,true
+A012,individual_packaging,Premium plan mix,share,0.07,0.13,0.22,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Case plan mix; sums to one with A010 and A011,LOW,2026-06-30,true
+A013,individual_pricing,Basic monthly list price,usd_per_month,19,29,39,SYNTHETIC_RECONSTRUCTION,Scenario baseline,No official HIPPRA individual price was approved,LOW,2026-06-30,true
+A014,individual_pricing,Professional monthly list price,usd_per_month,49,69,89,SYNTHETIC_RECONSTRUCTION,Scenario baseline,No official HIPPRA individual price was approved,LOW,2026-06-30,true
+A015,individual_pricing,Premium monthly list price,usd_per_month,99,129,159,SYNTHETIC_RECONSTRUCTION,Scenario baseline,No official HIPPRA individual price was approved,LOW,2026-06-30,true
+A016,individual_pricing,Annual prepayment discount,rate,0.05,0.10,0.15,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Separately modeled from list price,LOW,2026-06-30,true
+A017,individual_pricing,Annual plan adoption,share,0.15,0.30,0.50,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Controls realized effective ARPU,LOW,2026-06-30,true
+A018,unit_economics,Payment processing share of collected revenue,rate,0.032,0.029,0.026,EXTERNAL_BENCHMARK,Generic payment-processing benchmark,Not presented as an observed company rate,MEDIUM,2026-06-30,true
+A019,unit_economics,Monthly performance marketing spend,usd_per_month,10000,20000,40000,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Capacity constraint for acquisition,LOW,2026-06-30,true
+A020,unit_economics,Target individual customer acquisition cost,usd_per_customer,180,120,80,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Used as a diagnostic benchmark,LOW,2026-06-30,true
+A021,enterprise_acquisition,Monthly enterprise leads at month 1,leads_per_month,5,10,20,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Sales capacity starting point,LOW,2026-06-30,true
+A022,enterprise_acquisition,Enterprise lead qualification rate,rate,0.25,0.40,0.55,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Explicit enterprise funnel stage,LOW,2026-06-30,true
+A023,enterprise_acquisition,Qualified opportunity to proposal rate,rate,0.40,0.60,0.75,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Explicit enterprise funnel stage,LOW,2026-06-30,true
+A024,enterprise_acquisition,Proposal win rate,rate,0.15,0.25,0.35,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Major uncertainty tested in sensitivity,LOW,2026-06-30,true
+A025,enterprise_acquisition,Sales cycle length,months,6,4,3,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Creates capacity-linked timing,LOW,2026-06-30,true
+A026,enterprise_acquisition,Implementation delay after close,months,3,2,1,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Prevents immediate revenue recognition,LOW,2026-06-30,true
+A027,enterprise_packaging,Average covered seats per enterprise client,seats,25,50,100,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Major contract-size driver,LOW,2026-06-30,true
+A028,enterprise_pricing,Monthly enterprise seat price,usd_per_seat_month,12,18,25,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Scenario value; not an approved HIPPRA price,LOW,2026-06-30,true
+A029,enterprise_pricing,Monthly enterprise platform fee,usd_per_month,400,750,1200,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Scenario value; not an approved HIPPRA price,LOW,2026-06-30,true
+A030,enterprise_pricing,One-time implementation fee,usd_per_client,1000,2500,5000,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Kept outside recurring revenue,LOW,2026-06-30,true
+A031,enterprise_retention,Monthly enterprise logo churn,rate,0.020,0.010,0.005,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Proxy for renewals and contraction,LOW,2026-06-30,true
+A032,enterprise_retention,Monthly expansion in seats and recurring value,rate,0.005,0.010,0.020,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Applied after activation,LOW,2026-06-30,true
+A033,costs,Monthly cloud cost per paid individual user,usd_per_user_month,2.50,2.00,1.50,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Variable delivery cost,LOW,2026-06-30,true
+A034,costs,Monthly support cost per paid individual user,usd_per_user_month,4.00,3.00,2.00,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Variable delivery cost,LOW,2026-06-30,true
+A035,costs,Enterprise onboarding cost per new client,usd_per_client,500,350,250,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Variable implementation cost,LOW,2026-06-30,true
+A036,costs,Sales commission on new recurring and implementation revenue,rate,0.12,0.10,0.08,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Separates selling cost from delivery cost,LOW,2026-06-30,true
+A037,costs,Monthly fixed operating expense,usd_per_month,80000,60000,50000,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Required for break-even analysis,LOW,2026-06-30,true
+A038,enterprise_capacity,Maximum new enterprise contracts activated per month,clients_per_month,2,4,8,SYNTHETIC_RECONSTRUCTION,Commercial model reconstruction,Connects SOM to sales and implementation capacity,LOW,2026-06-30,true

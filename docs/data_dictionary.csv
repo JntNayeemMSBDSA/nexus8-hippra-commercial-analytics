@@ -1,0 +1,14 @@
+table,field,definition
+market_metric,market_unit,PROVIDER or HOSPITAL unit
+market_metric,metric_name,Named TAM SAM or source metric
+market_metric,metric_value,Integer distinct count or row count
+monthly_summary,scenario_id,One of ten pricing strategy identifiers
+monthly_summary,case_id,Conservative Base or Growth case
+monthly_summary,month_number,Forecast month 1 through 36
+monthly_summary,mrr,Individual plus enterprise recurring revenue; excludes one-time fees
+monthly_summary,total_revenue,MRR plus one-time implementation fee revenue
+monthly_summary,ending_subscribers,Modeled paid individual subscribers
+monthly_summary,active_enterprise_clients,Modeled active enterprise clients
+sensitivity_result,multiplier,Single-assumption perturbation around current-tier base
+competitor_observation,published_individual_price,Published monthly price or null when unavailable
+assumption,synthetic_flag,True when the value is reconstructed rather than observed

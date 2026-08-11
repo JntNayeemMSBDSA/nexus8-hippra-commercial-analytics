@@ -1,0 +1,11 @@
+scenario_id,scenario_name,individual_price_modifier,trial_days,conversion_modifier,lead_modifier,premium_mix_shift,annual_discount_override,enterprise_model,enterprise_seat_price_modifier,platform_fee_modifier,feature_access_rule
+S01,Current-tier baseline,1.00,30,1.00,1.00,0.00,,HYBRID,1.00,1.00,Three reconstructed individual tiers plus hybrid enterprise
+S02,Lower entry tier,0.80,30,1.12,1.05,-0.03,,HYBRID,0.95,0.90,Lower basic entry price with standard feature gates
+S03,Stronger premium pricing,1.15,30,0.94,1.00,0.08,,HYBRID,1.10,1.10,Premium analytics and support reserved for higher tiers
+S04,Annual prepayment,1.00,30,1.04,1.00,0.02,0.20,HYBRID,1.00,1.00,Annual prepayment receives a 20 percent discount
+S05,Expanded free trial,1.00,60,1.18,1.08,0.00,,HYBRID,1.00,1.00,Sixty day product trial before paid conversion
+S06,Freemium acquisition,0.92,30,1.25,1.40,-0.05,,HYBRID,0.95,0.90,Core networking remains free and paid plans unlock workflow tools
+S07,Specialty-focused package,1.08,30,1.10,1.15,0.06,,HYBRID,1.05,1.05,Specialty case rooms and expert workflows are packaged together
+S08,Enterprise per-seat pricing,0.95,30,1.00,1.00,0.00,,PER_SEAT,1.15,0.00,Enterprise contracts charge per covered seat without platform fee
+S09,Enterprise platform fee,0.95,30,1.00,1.00,0.00,,PLATFORM_FEE,0.00,1.30,Enterprise contracts use a flat platform fee without seat billing
+S10,Hybrid monetization,1.02,30,1.06,1.10,0.03,,HYBRID,1.05,1.10,Individual subscriptions and enterprise seat plus platform contracts

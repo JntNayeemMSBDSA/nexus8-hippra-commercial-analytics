@@ -1,0 +1,48 @@
+hospital_type,hospital_ownership,source_rows,distinct_hospitals
+Acute Care - Department of Defense,Department of Defense,32,32
+Acute Care - Veterans Administration,Veterans Health Administration,132,132
+Acute Care Hospitals,Government - Federal,25,25
+Acute Care Hospitals,Government - Hospital District or Authority,224,224
+Acute Care Hospitals,Government - Local,139,139
+Acute Care Hospitals,Government - State,51,51
+Acute Care Hospitals,Physician,73,73
+Acute Care Hospitals,Proprietary,648,648
+Acute Care Hospitals,Tribal,8,8
+Acute Care Hospitals,Voluntary non-profit - Church,204,204
+Acute Care Hospitals,Voluntary non-profit - Other,248,248
+Acute Care Hospitals,Voluntary non-profit - Private,1495,1495
+Childrens,Government - Hospital District or Authority,1,1
+Childrens,Government - State,3,3
+Childrens,Proprietary,7,7
+Childrens,Voluntary non-profit - Church,1,1
+Childrens,Voluntary non-profit - Other,12,12
+Childrens,Voluntary non-profit - Private,70,70
+Critical Access Hospitals,Government - Federal,9,9
+Critical Access Hospitals,Government - Hospital District or Authority,282,282
+Critical Access Hospitals,Government - Local,226,226
+Critical Access Hospitals,Government - State,11,11
+Critical Access Hospitals,Physician,5,5
+Critical Access Hospitals,Proprietary,61,61
+Critical Access Hospitals,Tribal,8,8
+Critical Access Hospitals,Voluntary non-profit - Church,54,54
+Critical Access Hospitals,Voluntary non-profit - Other,74,74
+Critical Access Hospitals,Voluntary non-profit - Private,648,648
+Long-term,Physician,1,1
+Long-term,Proprietary,2,2
+Long-term,Voluntary non-profit - Church,1,1
+Long-term,Voluntary non-profit - Private,1,1
+Psychiatric,Government - Federal,9,9
+Psychiatric,Government - Hospital District or Authority,2,2
+Psychiatric,Government - Local,17,17
+Psychiatric,Government - State,144,144
+Psychiatric,Physician,2,2
+Psychiatric,Proprietary,343,343
+Psychiatric,Voluntary non-profit - Church,7,7
+Psychiatric,Voluntary non-profit - Other,18,18
+Psychiatric,Voluntary non-profit - Private,93,93
+Rural Emergency Hospital,Government - Hospital District or Authority,7,7
+Rural Emergency Hospital,Government - Local,15,15
+Rural Emergency Hospital,Proprietary,6,6
+Rural Emergency Hospital,Voluntary non-profit - Church,1,1
+Rural Emergency Hospital,Voluntary non-profit - Other,3,3
+Rural Emergency Hospital,Voluntary non-profit - Private,9,9

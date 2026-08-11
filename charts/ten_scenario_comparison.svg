@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="475" viewBox="0 0 1000 475">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="30" y="42" font-family="Arial" font-size="24" font-weight="700" fill="#093B58">Base-case 36 month revenue by pricing scenario</text>
+<text x="258" y="99" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Current-tier baseline</text>
+<rect x="270" y="83" width="471.6" height="22" rx="3" fill="#1DA39D"/>
+<text x="749.6" y="99" font-family="Arial" font-size="13" fill="#263746">1,864,227</text>
+<text x="258" y="133" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Lower entry tier</text>
+<rect x="270" y="117" width="430.7" height="22" rx="3" fill="#1DA39D"/>
+<text x="708.7" y="133" font-family="Arial" font-size="13" fill="#263746">1,702,521</text>
+<text x="258" y="167" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Stronger premium pricing</text>
+<rect x="270" y="151" width="549.3" height="22" rx="3" fill="#1DA39D"/>
+<text x="827.3" y="167" font-family="Arial" font-size="13" fill="#263746">2,171,211</text>
+<text x="258" y="201" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Annual prepayment</text>
+<rect x="270" y="185" width="482.6" height="22" rx="3" fill="#1DA39D"/>
+<text x="760.6" y="201" font-family="Arial" font-size="13" fill="#263746">1,907,781</text>
+<text x="258" y="235" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Expanded free trial</text>
+<rect x="270" y="219" width="538.1" height="22" rx="3" fill="#1DA39D"/>
+<text x="816.1" y="235" font-family="Arial" font-size="13" fill="#263746">2,127,041</text>
+<text x="258" y="269" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Freemium acquisition</text>
+<rect x="270" y="253" width="598.3" height="22" rx="3" fill="#1DA39D"/>
+<text x="876.3" y="269" font-family="Arial" font-size="13" fill="#263746">2,364,925</text>
+<text x="258" y="303" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Specialty-focused package</text>
+<rect x="270" y="287" width="620.0" height="22" rx="3" fill="#1DA39D"/>
+<text x="898.0" y="303" font-family="Arial" font-size="13" fill="#263746">2,450,728</text>
+<text x="258" y="337" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Enterprise per-seat pricing</text>
+<rect x="270" y="321" width="406.7" height="22" rx="3" fill="#1DA39D"/>
+<text x="684.7" y="337" font-family="Arial" font-size="13" fill="#263746">1,607,681</text>
+<text x="258" y="371" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Enterprise platform fee</text>
+<rect x="270" y="355" width="374.3" height="22" rx="3" fill="#1DA39D"/>
+<text x="652.3" y="371" font-family="Arial" font-size="13" fill="#263746">1,479,414</text>
+<text x="258" y="405" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Hybrid monetization</text>
+<rect x="270" y="389" width="552.8" height="22" rx="3" fill="#1DA39D"/>
+<text x="830.8" y="405" font-family="Arial" font-size="13" fill="#263746">2,185,103</text>
+</svg>

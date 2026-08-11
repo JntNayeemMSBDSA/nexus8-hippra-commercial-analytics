@@ -1,0 +1,225 @@
+{
+  "created_at_utc": "2026-08-11T04:55:19+00:00",
+  "files": [
+    {
+      "path": "METHODOLOGY.md",
+      "sha256": "9a1c79e1f987bbe135d350877cf32f85676a2087f40a579d1cb08af0bc48f2c0",
+      "size_bytes": 1137
+    },
+    {
+      "path": "README.md",
+      "sha256": "a8f5c31966aa73d47ba2b2ff69bceccfc389e069e621ccf7e421998b33871f80",
+      "size_bytes": 7822
+    },
+    {
+      "path": "RESUME_BULLET_CERTIFICATION.json",
+      "sha256": "795b7be04e886473e89cc2d708191d5403e98bd70ab3eb853aa3f287647a0fc8",
+      "size_bytes": 2320
+    },
+    {
+      "path": "charts/competitor_feature_comparison.svg",
+      "sha256": "1efad001bffd002b90a27d7238b14986468ba99f3048487139330af6b354ade9",
+      "size_bytes": 10469
+    },
+    {
+      "path": "charts/hospital_market_by_type.svg",
+      "sha256": "c66b4b195aac4ed85364e5c16cdf68294c2963341d2dfdb4bd371f5606fb2c7e",
+      "size_bytes": 2459
+    },
+    {
+      "path": "charts/provider_market_by_specialty.svg",
+      "sha256": "54163509f165c627b49c4478d9e73e6cd09799c6935c4d3183fbaf45b8d38035",
+      "size_bytes": 3551
+    },
+    {
+      "path": "charts/provider_market_by_state.svg",
+      "sha256": "a81ebf246b4d031c1f961308538d8d21074b4a08e26e2636a16b907532791384",
+      "size_bytes": 4175
+    },
+    {
+      "path": "charts/sensitivity_ranking.svg",
+      "sha256": "490e66f45fbb9163bfc2c2554eec25f3c479e96dd8ad0b89be7cc922a98acf25",
+      "size_bytes": 4472
+    },
+    {
+      "path": "charts/ten_scenario_comparison.svg",
+      "sha256": "b91f42da03df85b57cebfdde2cee9e687ec56e39917340461dc065c78d41d725",
+      "size_bytes": 3106
+    },
+    {
+      "path": "charts/three_case_forecast.svg",
+      "sha256": "0e0e302c43ed12e66f9edaa13acc0ed8cf11487c69165346eb9c32a3fbae0285",
+      "size_bytes": 3905
+    },
+    {
+      "path": "config/assumptions.csv",
+      "sha256": "cddd0693ba8dc4c12968d3145377689a01bcccb22b5cff35ca07088ee9e78b38",
+      "size_bytes": 7461
+    },
+    {
+      "path": "config/pricing_scenarios.csv",
+      "sha256": "d1a2ab318960a7685ed7ac539ba2d87b9adbed8b18c10d287faf95efce4692d2",
+      "size_bytes": 1510
+    },
+    {
+      "path": "config/project.example.json",
+      "sha256": "2afd85540705a2d32ec62a69fea720a90785cd86ec5a46ab4d363ea105c58922",
+      "size_bytes": 333
+    },
+    {
+      "path": "data/commercial/assumptions.csv",
+      "sha256": "cddd0693ba8dc4c12968d3145377689a01bcccb22b5cff35ca07088ee9e78b38",
+      "size_bytes": 7461
+    },
+    {
+      "path": "data/commercial/pricing_scenarios.csv",
+      "sha256": "d1a2ab318960a7685ed7ac539ba2d87b9adbed8b18c10d287faf95efce4692d2",
+      "size_bytes": 1510
+    },
+    {
+      "path": "data/competitors/competitor_matrix.csv",
+      "sha256": "a4d2c3403bd0a7a6e209d6eb600edd1b238a168577c49293b5ecd6561247f4cb",
+      "size_bytes": 1930
+    },
+    {
+      "path": "data/forecast/monthly_summary.csv",
+      "sha256": "ce4d1a2e2acd9cd086d3052d7eb1c7edffce1f72ba51c66ac95e0219690618e0",
+      "size_bytes": 198513
+    },
+    {
+      "path": "data/forecast/scenario_case_summary.csv",
+      "sha256": "d8e560ed9c8a9719b730b8323663661ff521a50e4fc334e54f22e5499e10f431",
+      "size_bytes": 4335
+    },
+    {
+      "path": "data/forecast/sensitivity_results.csv",
+      "sha256": "c4e8ae4c57f76528bfe1079c92656407450cb2c39feabd87a51e951245607121",
+      "size_bytes": 2053
+    },
+    {
+      "path": "data/mappings/hospital_mapping.csv",
+      "sha256": "084299b1c684931dd7e979d30724f73e9ca20e6be06f400291c50c0f14ce554a",
+      "size_bytes": 2403
+    },
+    {
+      "path": "data/mappings/specialty_mapping.csv",
+      "sha256": "629ae68ff52375d9cf8eee49dfe8eb9fe4233ca31861d30511d25bcbf962a104",
+      "size_bytes": 7468
+    },
+    {
+      "path": "data/market/hospital_by_location.csv",
+      "sha256": "73d3e16501b5933675f8feb1ba529f2c83fa0487a9317212f9b8bd82eea5cab0",
+      "size_bytes": 61
+    },
+    {
+      "path": "data/market/hospital_by_ownership.csv",
+      "sha256": "330f67757b835d5c8ea6bdb0a87dc70330115ec68e101c23987c25a275bb64bd",
+      "size_bytes": 368
+    },
+    {
+      "path": "data/market/hospital_by_state.csv",
+      "sha256": "e3762c41b7a8a79f221e6085c4d26a33ddbe5c51f48f2a098b877f9533e2c243",
+      "size_bytes": 439
+    },
+    {
+      "path": "data/market/hospital_by_type.csv",
+      "sha256": "cd274d7de50240b648d905d7bf0e2cd8f759d7b0128f858feb9791a841e1609f",
+      "size_bytes": 243
+    },
+    {
+      "path": "data/market/hospital_by_type_state.csv",
+      "sha256": "1cea8ed249818151808ba83455b776ba4cac463ea3c0b5cfda90b7ee710355e2",
+      "size_bytes": 8153
+    },
+    {
+      "path": "data/market/hospital_rating_missingness.csv",
+      "sha256": "a0bb2a70fc07fc40ed08eb530619c8759505b15f09e707e6e355242991235261",
+      "size_bytes": 533
+    },
+    {
+      "path": "data/market/market_metrics.csv",
+      "sha256": "5c57e2f7a005f5f33a2ecbb38611065682ad8c42015e3669f5d4a8ec8890550c",
+      "size_bytes": 1085
+    },
+    {
+      "path": "data/market/provider_by_location.csv",
+      "sha256": "6b8c8d39bf5cf7bf1cd4a4df24b29c31deb65f7163b42c4339023f6312bb3de6",
+      "size_bytes": 115
+    },
+    {
+      "path": "data/market/provider_by_raw_specialty.csv",
+      "sha256": "c7e28550d255d2de821c2ce05da381e8ad0febc9448def42a5cde2e9573681a5",
+      "size_bytes": 3246
+    },
+    {
+      "path": "data/market/provider_by_specialty_group.csv",
+      "sha256": "9fe96072a4c918ebaa18235574935fd67f18039981fa272efdc8dc96d00ba60a",
+      "size_bytes": 316
+    },
+    {
+      "path": "data/market/provider_by_specialty_state.csv",
+      "sha256": "d516721f3b4e1999a3ee64477985001bb881f7ca9a5defa464f37f6c7be20931",
+      "size_bytes": 16589
+    },
+    {
+      "path": "data/market/provider_by_state.csv",
+      "sha256": "c126e88bcde78845b89a35930f9174eb02fb35c728d93a3245797f9e4ef33cf6",
+      "size_bytes": 600
+    },
+    {
+      "path": "data/market/provider_zip_profile.csv",
+      "sha256": "b19e4d9f75da1bbd972459fe89d279bfdd6c51dbf515e6eff85cf2ec9b3d6215",
+      "size_bytes": 156
+    },
+    {
+      "path": "data/source_registry.json",
+      "sha256": "655f8c23ea5df59cff53dbddc440d99efdc27ed96f7155e456176854a4759f06",
+      "size_bytes": 6632
+    },
+    {
+      "path": "docs/data_dictionary.csv",
+      "sha256": "3400221e59d4e8e880fa9899efa9831ddb4dcc42deeb6bc407ba586c1888bdd0",
+      "size_bytes": 971
+    },
+    {
+      "path": "qa/qa_test_results.csv",
+      "sha256": "bbdd7f05112a2ed2cacffb73f516892503e3594617f64bee297448ec76411a25",
+      "size_bytes": 1775
+    },
+    {
+      "path": "qa/repository_verification.json",
+      "sha256": "e3c6684c717cd6d7c9a37f1033c4c04f4ff01154536f758d9da29c220dabdf0c",
+      "size_bytes": 2281
+    },
+    {
+      "path": "sql/01_schema_and_raw.sql",
+      "sha256": "3978824818335dae8651cb60549c75005a343ac2a1c8012705c266307237f7ec",
+      "size_bytes": 6989
+    },
+    {
+      "path": "sql/02_transform_and_market.sql",
+      "sha256": "7fad17b18dc7279e3c1acfe082713c2a123ea5f2825761fc9b55b7421813419d",
+      "size_bytes": 17638
+    },
+    {
+      "path": "sql/03_commercial_schema.sql",
+      "sha256": "57f262ddbe4dbbd411fe15f79a3050a4d71183c999f43b7d224fdd5574a07c5e",
+      "size_bytes": 7476
+    },
+    {
+      "path": "sql/04_forecast.sql",
+      "sha256": "181f9aeda3d1496c66ffd57bc4432d3255bcf10e10b31249b80b7d5bdf0383a2",
+      "size_bytes": 20559
+    },
+    {
+      "path": "src/repository_verifier.py",
+      "sha256": "0e84baceb08067a6e208c17be4ad53b353d13c637fef0e5edceae601b3b4bddd",
+      "size_bytes": 3527
+    },
+    {
+      "path": "src/runner.py",
+      "sha256": "4d4c77d93208760dd88d218309618f08fbe320c91bce57008974314cea06380b",
+      "size_bytes": 66036
+    }
+  ]
+}

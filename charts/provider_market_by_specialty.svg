@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="543" viewBox="0 0 1000 543">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="30" y="42" font-family="Arial" font-size="24" font-weight="700" fill="#093B58">Provider market by commercial specialty group</text>
+<text x="258" y="99" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Other</text>
+<rect x="270" y="83" width="620.0" height="22" rx="3" fill="#1DA39D"/>
+<text x="898.0" y="99" font-family="Arial" font-size="13" fill="#263746">356,801</text>
+<text x="258" y="133" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Advanced Practice</text>
+<rect x="270" y="117" width="548.6" height="22" rx="3" fill="#1DA39D"/>
+<text x="826.6" y="133" font-family="Arial" font-size="13" fill="#263746">315,726</text>
+<text x="258" y="167" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Primary Care</text>
+<rect x="270" y="151" width="319.1" height="22" rx="3" fill="#1DA39D"/>
+<text x="597.1" y="167" font-family="Arial" font-size="13" fill="#263746">183,639</text>
+<text x="258" y="201" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Surgical</text>
+<rect x="270" y="185" width="135.6" height="22" rx="3" fill="#1DA39D"/>
+<text x="413.6" y="201" font-family="Arial" font-size="13" fill="#263746">78,023</text>
+<text x="258" y="235" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Acute Care</text>
+<rect x="270" y="219" width="134.6" height="22" rx="3" fill="#1DA39D"/>
+<text x="412.6" y="235" font-family="Arial" font-size="13" fill="#263746">77,468</text>
+<text x="258" y="269" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Medical Specialty</text>
+<rect x="270" y="253" width="119.8" height="22" rx="3" fill="#1DA39D"/>
+<text x="397.8" y="269" font-family="Arial" font-size="13" fill="#263746">68,966</text>
+<text x="258" y="303" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Anesthesia Pain Rehab</text>
+<rect x="270" y="287" width="97.0" height="22" rx="3" fill="#1DA39D"/>
+<text x="375.0" y="303" font-family="Arial" font-size="13" fill="#263746">55,818</text>
+<text x="258" y="337" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Diagnostic Therapeutic</text>
+<rect x="270" y="321" width="83.8" height="22" rx="3" fill="#1DA39D"/>
+<text x="361.8" y="337" font-family="Arial" font-size="13" fill="#263746">48,213</text>
+<text x="258" y="371" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Neuro Behavioral</text>
+<rect x="270" y="355" width="65.4" height="22" rx="3" fill="#1DA39D"/>
+<text x="343.4" y="371" font-family="Arial" font-size="13" fill="#263746">37,626</text>
+<text x="258" y="405" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Cardiovascular</text>
+<rect x="270" y="389" width="52.6" height="22" rx="3" fill="#1DA39D"/>
+<text x="330.6" y="405" font-family="Arial" font-size="13" fill="#263746">30,290</text>
+<text x="258" y="439" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Womens Health</text>
+<rect x="270" y="423" width="39.6" height="22" rx="3" fill="#1DA39D"/>
+<text x="317.6" y="439" font-family="Arial" font-size="13" fill="#263746">22,815</text>
+<text x="258" y="473" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Oncology Hematology</text>
+<rect x="270" y="457" width="37.1" height="22" rx="3" fill="#1DA39D"/>
+<text x="315.1" y="473" font-family="Arial" font-size="13" fill="#263746">21,354</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="407" viewBox="0 0 1000 407">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="30" y="42" font-family="Arial" font-size="24" font-weight="700" fill="#093B58">Hospital market by type</text>
+<text x="258" y="99" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Acute Care Hospitals</text>
+<rect x="270" y="83" width="620.0" height="22" rx="3" fill="#DA5810"/>
+<text x="898.0" y="99" font-family="Arial" font-size="13" fill="#263746">3,115</text>
+<text x="258" y="133" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Critical Access Hospitals</text>
+<rect x="270" y="117" width="274.3" height="22" rx="3" fill="#DA5810"/>
+<text x="552.3" y="133" font-family="Arial" font-size="13" fill="#263746">1,378</text>
+<text x="258" y="167" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Psychiatric</text>
+<rect x="270" y="151" width="126.4" height="22" rx="3" fill="#DA5810"/>
+<text x="404.4" y="167" font-family="Arial" font-size="13" fill="#263746">635</text>
+<text x="258" y="201" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Acute Care - Veterans Administrati</text>
+<rect x="270" y="185" width="26.3" height="22" rx="3" fill="#DA5810"/>
+<text x="304.3" y="201" font-family="Arial" font-size="13" fill="#263746">132</text>
+<text x="258" y="235" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Childrens</text>
+<rect x="270" y="219" width="18.7" height="22" rx="3" fill="#DA5810"/>
+<text x="296.7" y="235" font-family="Arial" font-size="13" fill="#263746">94</text>
+<text x="258" y="269" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Rural Emergency Hospital</text>
+<rect x="270" y="253" width="8.2" height="22" rx="3" fill="#DA5810"/>
+<text x="286.2" y="269" font-family="Arial" font-size="13" fill="#263746">41</text>
+<text x="258" y="303" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Acute Care - Department of Defense</text>
+<rect x="270" y="287" width="6.4" height="22" rx="3" fill="#DA5810"/>
+<text x="284.4" y="303" font-family="Arial" font-size="13" fill="#263746">32</text>
+<text x="258" y="337" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">Long-term</text>
+<rect x="270" y="321" width="1.0" height="22" rx="3" fill="#DA5810"/>
+<text x="279.0" y="337" font-family="Arial" font-size="13" fill="#263746">5</text>
+</svg>

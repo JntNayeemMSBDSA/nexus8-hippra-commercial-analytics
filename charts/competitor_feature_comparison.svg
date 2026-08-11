@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="878" height="442" viewBox="0 0 878 442">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="30" y="38" font-family="Arial" font-size="24" font-weight="700" fill="#093B58">Competitor feature evidence</text>
+<text transform="translate(245,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">free access</text>
+<text transform="translate(303,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">case collaboration</text>
+<text transform="translate(361,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">expert interaction</text>
+<text transform="translate(419,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">secure communication</text>
+<text transform="translate(477,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">education</text>
+<text transform="translate(535,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">clinical trial content</text>
+<text transform="translate(593,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">professional networking</text>
+<text transform="translate(651,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">enterprise offering</text>
+<text transform="translate(709,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">administrative controls</text>
+<text transform="translate(767,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">institutional security</text>
+<text transform="translate(825,140) rotate(-55)" font-family="Arial" font-size="12" fill="#263746">support</text>
+<text x="198" y="185" text-anchor="end" font-family="Arial" font-size="15" font-weight="700" fill="#093B58">Doximity</text>
+<rect x="210" y="150" width="50" height="50" rx="6" fill="#1DA39D"/><text x="235" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="268" y="150" width="50" height="50" rx="6" fill="#1DA39D"/><text x="293" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="326" y="150" width="50" height="50" rx="6" fill="#DA5810"/><text x="351" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">No</text>
+<rect x="384" y="150" width="50" height="50" rx="6" fill="#1DA39D"/><text x="409" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="442" y="150" width="50" height="50" rx="6" fill="#DA5810"/><text x="467" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">No</text>
+<rect x="500" y="150" width="50" height="50" rx="6" fill="#DA5810"/><text x="525" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">No</text>
+<rect x="558" y="150" width="50" height="50" rx="6" fill="#1DA39D"/><text x="583" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="616" y="150" width="50" height="50" rx="6" fill="#1DA39D"/><text x="641" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="674" y="150" width="50" height="50" rx="6" fill="#1DA39D"/><text x="699" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="732" y="150" width="50" height="50" rx="6" fill="#1DA39D"/><text x="757" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="790" y="150" width="50" height="50" rx="6" fill="#1DA39D"/><text x="815" y="181" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<text x="198" y="243" text-anchor="end" font-family="Arial" font-size="15" font-weight="700" fill="#093B58">Figure 1</text>
+<rect x="210" y="208" width="50" height="50" rx="6" fill="#1DA39D"/><text x="235" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="268" y="208" width="50" height="50" rx="6" fill="#1DA39D"/><text x="293" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="326" y="208" width="50" height="50" rx="6" fill="#1DA39D"/><text x="351" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="384" y="208" width="50" height="50" rx="6" fill="#D9D9D9"/><text x="409" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">?</text>
+<rect x="442" y="208" width="50" height="50" rx="6" fill="#1DA39D"/><text x="467" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="500" y="208" width="50" height="50" rx="6" fill="#DA5810"/><text x="525" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">No</text>
+<rect x="558" y="208" width="50" height="50" rx="6" fill="#1DA39D"/><text x="583" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="616" y="208" width="50" height="50" rx="6" fill="#D9D9D9"/><text x="641" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">?</text>
+<rect x="674" y="208" width="50" height="50" rx="6" fill="#D9D9D9"/><text x="699" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">?</text>
+<rect x="732" y="208" width="50" height="50" rx="6" fill="#D9D9D9"/><text x="757" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">?</text>
+<rect x="790" y="208" width="50" height="50" rx="6" fill="#1DA39D"/><text x="815" y="239" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<text x="198" y="301" text-anchor="end" font-family="Arial" font-size="15" font-weight="700" fill="#093B58">HIPPRA</text>
+<rect x="210" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="235" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="268" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="293" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="326" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="351" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="384" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="409" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="442" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="467" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="500" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="525" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="558" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="583" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="616" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="641" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="674" y="266" width="50" height="50" rx="6" fill="#D9D9D9"/><text x="699" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">?</text>
+<rect x="732" y="266" width="50" height="50" rx="6" fill="#D9D9D9"/><text x="757" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">?</text>
+<rect x="790" y="266" width="50" height="50" rx="6" fill="#1DA39D"/><text x="815" y="297" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<text x="198" y="359" text-anchor="end" font-family="Arial" font-size="15" font-weight="700" fill="#093B58">Sermo</text>
+<rect x="210" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="235" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="268" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="293" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="326" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="351" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="384" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="409" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="442" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="467" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="500" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="525" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="558" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="583" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="616" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="641" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="674" y="324" width="50" height="50" rx="6" fill="#D9D9D9"/><text x="699" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">?</text>
+<rect x="732" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="757" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+<rect x="790" y="324" width="50" height="50" rx="6" fill="#1DA39D"/><text x="815" y="355" text-anchor="middle" font-family="Arial" font-size="12" font-weight="700" fill="#FFFFFF">Yes</text>
+</svg>

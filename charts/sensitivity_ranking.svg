@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="679" viewBox="0 0 1000 679">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="30" y="42" font-family="Arial" font-size="24" font-weight="700" fill="#093B58">One-variable sensitivity by absolute revenue change</text>
+<text x="258" y="99" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A005_HIGH</text>
+<rect x="270" y="83" width="620.0" height="22" rx="3" fill="#DA5810"/>
+<text x="898.0" y="99" font-family="Arial" font-size="13" fill="#263746">12</text>
+<text x="258" y="133" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A005_LOW</text>
+<rect x="270" y="117" width="620.0" height="22" rx="3" fill="#DA5810"/>
+<text x="898.0" y="133" font-family="Arial" font-size="13" fill="#263746">12</text>
+<text x="258" y="167" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A013_HIGH</text>
+<rect x="270" y="151" width="620.0" height="22" rx="3" fill="#DA5810"/>
+<text x="898.0" y="167" font-family="Arial" font-size="13" fill="#263746">12</text>
+<text x="258" y="201" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A013_LOW</text>
+<rect x="270" y="185" width="620.0" height="22" rx="3" fill="#DA5810"/>
+<text x="898.0" y="201" font-family="Arial" font-size="13" fill="#263746">12</text>
+<text x="258" y="235" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A002_HIGH</text>
+<rect x="270" y="219" width="451.1" height="22" rx="3" fill="#DA5810"/>
+<text x="729.1" y="235" font-family="Arial" font-size="13" fill="#263746">9</text>
+<text x="258" y="269" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A024_HIGH</text>
+<rect x="270" y="253" width="407.9" height="22" rx="3" fill="#DA5810"/>
+<text x="685.9" y="269" font-family="Arial" font-size="13" fill="#263746">8</text>
+<text x="258" y="303" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A024_LOW</text>
+<rect x="270" y="287" width="407.9" height="22" rx="3" fill="#DA5810"/>
+<text x="685.9" y="303" font-family="Arial" font-size="13" fill="#263746">8</text>
+<text x="258" y="337" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A002_LOW</text>
+<rect x="270" y="321" width="404.8" height="22" rx="3" fill="#DA5810"/>
+<text x="682.8" y="337" font-family="Arial" font-size="13" fill="#263746">8</text>
+<text x="258" y="371" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A007_LOW</text>
+<rect x="270" y="355" width="228.9" height="22" rx="3" fill="#DA5810"/>
+<text x="506.9" y="371" font-family="Arial" font-size="13" fill="#263746">4</text>
+<text x="258" y="405" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A027_HIGH</text>
+<rect x="270" y="389" width="224.4" height="22" rx="3" fill="#DA5810"/>
+<text x="502.4" y="405" font-family="Arial" font-size="13" fill="#263746">4</text>
+<text x="258" y="439" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A027_LOW</text>
+<rect x="270" y="423" width="224.4" height="22" rx="3" fill="#DA5810"/>
+<text x="502.4" y="439" font-family="Arial" font-size="13" fill="#263746">4</text>
+<text x="258" y="473" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A007_HIGH</text>
+<rect x="270" y="457" width="204.4" height="22" rx="3" fill="#DA5810"/>
+<text x="482.4" y="473" font-family="Arial" font-size="13" fill="#263746">4</text>
+<text x="258" y="507" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A025_HIGH</text>
+<rect x="270" y="491" width="140.7" height="22" rx="3" fill="#DA5810"/>
+<text x="418.7" y="507" font-family="Arial" font-size="13" fill="#263746">3</text>
+<text x="258" y="541" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A025_LOW</text>
+<rect x="270" y="525" width="0.0" height="22" rx="3" fill="#DA5810"/>
+<text x="278.0" y="541" font-family="Arial" font-size="13" fill="#263746">0</text>
+<text x="258" y="575" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A037_HIGH</text>
+<rect x="270" y="559" width="0.0" height="22" rx="3" fill="#DA5810"/>
+<text x="278.0" y="575" font-family="Arial" font-size="13" fill="#263746">0</text>
+<text x="258" y="609" text-anchor="end" font-family="Arial" font-size="14" fill="#263746">A037_LOW</text>
+<rect x="270" y="593" width="0.0" height="22" rx="3" fill="#DA5810"/>
+<text x="278.0" y="609" font-family="Arial" font-size="13" fill="#263746">0</text>
+</svg>

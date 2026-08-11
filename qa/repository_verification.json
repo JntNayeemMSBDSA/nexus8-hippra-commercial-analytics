@@ -1,0 +1,109 @@
+{
+  "findings": [
+    {
+      "passed": true,
+      "test": "required:README.md"
+    },
+    {
+      "passed": true,
+      "test": "required:METHODOLOGY.md"
+    },
+    {
+      "passed": true,
+      "test": "required:RESUME_BULLET_CERTIFICATION.json"
+    },
+    {
+      "passed": true,
+      "test": "required:qa/qa_test_results.csv"
+    },
+    {
+      "passed": true,
+      "test": "required:qa/repository_verification.json"
+    },
+    {
+      "passed": true,
+      "test": "required:data/source_registry.json"
+    },
+    {
+      "passed": true,
+      "test": "required:data/market/market_metrics.csv"
+    },
+    {
+      "passed": true,
+      "test": "required:data/competitors/competitor_matrix.csv"
+    },
+    {
+      "passed": true,
+      "test": "required:data/commercial/assumptions.csv"
+    },
+    {
+      "passed": true,
+      "test": "required:data/commercial/pricing_scenarios.csv"
+    },
+    {
+      "passed": true,
+      "test": "required:data/forecast/scenario_case_summary.csv"
+    },
+    {
+      "passed": true,
+      "test": "required:data/forecast/monthly_summary.csv"
+    },
+    {
+      "passed": true,
+      "test": "required:data/forecast/sensitivity_results.csv"
+    },
+    {
+      "passed": true,
+      "test": "required:sql/01_schema_and_raw.sql"
+    },
+    {
+      "passed": true,
+      "test": "required:sql/02_transform_and_market.sql"
+    },
+    {
+      "passed": true,
+      "test": "required:sql/03_commercial_schema.sql"
+    },
+    {
+      "passed": true,
+      "test": "required:sql/04_forecast.sql"
+    },
+    {
+      "passed": true,
+      "test": "required:src/runner.py"
+    },
+    {
+      "passed": true,
+      "test": "required:src/repository_verifier.py"
+    },
+    {
+      "passed": true,
+      "test": "certification_all_pass"
+    },
+    {
+      "passed": true,
+      "test": "certification_status"
+    },
+    {
+      "passed": true,
+      "test": "readme_no_dash_glyphs"
+    },
+    {
+      "details": [],
+      "passed": true,
+      "test": "no_blocked_private_or_credential_patterns"
+    },
+    {
+      "details": [],
+      "passed": true,
+      "test": "no_file_over_95mb"
+    },
+    {
+      "observed_bytes": 451788,
+      "passed": true,
+      "test": "repository_under_100mb"
+    }
+  ],
+  "repository_bytes": 451788,
+  "status": "PASS"
+}

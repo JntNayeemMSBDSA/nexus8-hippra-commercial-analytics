@@ -1,0 +1,8 @@
+{
+  "credential_storage": "private local keychain or environment; never commit the value",
+  "hospital_source": "/path/to/pinned/hospital.csv",
+  "project_root": "/path/to/private/workspace",
+  "provider_source": "/path/to/pinned/provider.csv",
+  "sql_container": "project-sqlserver",
+  "sql_database": "HippraCommercialAnalytics"
+}
