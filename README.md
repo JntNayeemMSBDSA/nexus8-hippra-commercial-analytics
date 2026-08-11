@@ -1,71 +1,262 @@
-# HIPPRA Commercial Analytics Reconstruction
+# How I Modeled HIPPRA's Market, Pricing, and 36-Month Revenue
 
-## The business problem
+This project started with a question that sounded simple: who would pay for HIPPRA, what should they pay, and how long would it take for the business to cover its costs?
 
-During my Nexus 8 internship, I needed a defensible way to answer three linked questions for HIPPRA: how large the reachable provider and hospital markets were, how the product compared with established healthcare professional platforms, and how different pricing choices could change a 36 month commercial outlook. The original work was not available as a reproducible public project, so I rebuilt it from pinned CMS files, approved HIPPRA definitions, dated public competitor evidence, and clearly labeled synthetic assumptions.
+HIPPRA was being developed as a collaboration platform for healthcare professionals. During my Business Analyst internship at Nexus 8 International, I supported the pricing and revenue-planning work around the product. The challenge was that an early-stage product does not have years of customer, billing, retention, and sales data. I had to build a useful commercial model without pretending that uncertain inputs were known facts.
 
-## What I was responsible for
+I broke the problem into four parts:
 
-I reconstructed the full analytical chain in Microsoft SQL Server. I loaded and preserved 1,296,739 CMS provider rows with all 81 source columns and 5,432 hospital rows with all 38 source columns. I then profiled identifiers and missingness, mapped specialties and locations, sized provider and hospital markets separately, created a competitor evidence matrix, governed 38 assumptions, tested ten materially different pricing strategies, and ran conservative, base, and growth forecasts for every strategy across months 1 through 36.
+1. Measure the possible provider and hospital markets.
+2. Understand what clinicians could already get from Doximity, Figure 1, and Sermo.
+3. Turn unknown commercial inputs into visible assumptions.
+4. Test pricing and packaging choices under different operating conditions.
+
+The original internship files stayed on the company computer. I later rebuilt the technical implementation using pinned public CMS files, dated competitor evidence, approved HIPPRA reconstruction notes, and synthetic commercial assumptions. This repository recreates the analysis method. It does not disclose proprietary company data or claim that modeled revenue was actually earned.
+
+> Analyzed 1.3M+ CMS provider records and 5,400+ hospitals in SQL Server to size HIPPRA's target market by specialty, state, hospital type, and location; compared pricing and features across Doximity, Figure 1, and Sermo, and tested 20+ commercial assumptions across 10 pricing scenarios and three revenue forecasts covering 36 months.
+
+## The decisions I was trying to support
+
+The work was built around business decisions, not around producing a large collection of tables.
+
+| Business question | How I approached it |
+|---|---|
+| Who could use HIPPRA? | Segmented CMS providers by profession, specialty, state, and location. |
+| Which organizations could buy an enterprise offering? | Segmented hospitals by Facility ID, type, ownership, state, and location. |
+| Why would someone pay when alternatives are free? | Compared access, pricing, collaboration, communication, education, networking, and enterprise features. |
+| What should HIPPRA charge? | Tested ten different pricing and packaging structures instead of choosing one unsupported price. |
+| What could happen over three years? | Ran conservative, base, and growth assumptions through individual and enterprise monthly forecasts. |
+| What could make the plan fail? | Tested conversion, churn, lead growth, win rate, sales cycle, contract size, price, and operating cost sensitivity. |
+
+## Part 1: Building the market view
+
+I used two fixed CMS releases that matched the scale in the original analysis:
+
+| Source | Rows | Columns | Analytical identifier |
+|---|---:|---:|---|
+| CMS Medicare Physician and Other Practitioners, provider-level file | 1,296,739 | 81 | Rendering NPI |
+| CMS Hospital General Information | 5,432 | 38 | Facility ID |
+
+I loaded every source column into SQL Server before creating smaller analytical tables. NPI, Facility ID, ZIP, and other identifiers stayed as text so that leading zeros would not be lost.
+
+The provider file is based on Medicare fee-for-service billing activity. It is not a list of every licensed clinician in the United States, and it does not tell me who wants to buy HIPPRA. It also mixes physicians, advanced practice clinicians, allied health professionals, organizations, and suppliers. I profiled those differences before defining a market.
+
+The hospital file had a different grain and a different buyer meaning. I did not add provider and hospital counts together. One provider represents a possible individual user. One hospital represents a possible institutional account. Combining them would have created a number with no useful commercial interpretation.
+
+### TAM, SAM, and SOM
+
+I used the following definitions:
+
+- **TAM** is the broad universe observed in the selected CMS source.
+- **SAM** applies the approved profession and geography rules.
+- **SOM** comes from the 36-month acquisition and sales model. It is not an arbitrary percentage of TAM.
+
+| Market | TAM | SAM | How SOM is determined |
+|---|---:|---:|---|
+| Providers | 1,296,739 distinct valid NPIs | 957,274 domestic physicians, nurse practitioners, and physician assistants | Month 36 paid subscribers generated by leads, trials, conversion, reactivation, and churn, capped by provider SAM |
+| Hospitals | 5,432 distinct Facility IDs | 5,366 domestic hospitals | Month 36 active enterprise clients generated by leads, qualification, proposals, win rate, sales-cycle delay, and implementation capacity, capped by hospital SAM |
+
+The difference between the provider TAM and SAM mainly comes from profession and location rules. The hospital SAM remains close to TAM because the approved HIPPRA definition included all certified hospital types and ownership categories nationally.
 
 ![Provider market by specialty](charts/provider_market_by_specialty.svg)
-
-## Why the data was difficult
-
-The provider file is a billing-based CMS snapshot, not a census of every US clinician. Source rows and distinct NPIs are different measures. Provider types also mix physicians, advanced practice clinicians, allied health professionals, organizations, and suppliers. Locations include standard US states, territories, military addresses, foreign values, and unresolved records. The hospital file uses Facility ID as its analytical identifier, and missing ratings must stay missing rather than becoming zero. I kept provider and hospital units separate throughout the model.
-
-## Why I used SQL Server
-
-The resume claim specifically names SQL Server, so the headline work had to execute there. The project creates raw, staging, reference, mart, commercial, forecast, and QA schemas. SQL Server performs the raw CSV loads, cleaning, market aggregation, scenario expansion, monthly roll forwards, sensitivity runs, and acceptance tests. Python only supervises execution, exports aggregated SQL results, renders deterministic SVG charts, and verifies the public repository.
-
-## Market definitions
-
-Provider broad TAM is 1,296,739 distinct syntactically valid NPIs observed in the pinned CMS file. It is not labeled as every US clinician. Provider SAM is 957,274 domestic physician, nurse practitioner, and physician assistant NPIs under the approved national target definition, with no additional specialty or activity minimum. Provider SOM is the month 36 paid subscriber result from each forecast, capped by provider SAM and driven by leads, trials, conversion, reactivation, and churn.
-
-Hospital broad TAM is 5,432 distinct Facility IDs. Hospital SAM is 5,366 domestic hospitals because the approved definition includes every certified hospital type and ownership category. Enterprise SOM is the month 36 active client result, capped by hospital SAM and driven by enterprise leads, qualification, proposals, win rate, sales cycle, implementation delay, and activation capacity.
 
 ![Provider market by state](charts/provider_market_by_state.svg)
 
 ![Hospital market by type](charts/hospital_market_by_type.svg)
 
-## Competitor comparison
+The detailed market outputs are in [`data/market`](data/market), and the classification rules are in the [specialty mapping](data/mappings/specialty_mapping.csv), [hospital mapping](data/mappings/hospital_mapping.csv), and [market transformation SQL](sql/02_transform_and_market.sql).
 
-I compared HIPPRA with Doximity, Figure 1, and Sermo across access, eligibility, collaboration, expert interaction, communication, education, clinical-trial content, networking, enterprise controls, security, support, and price publication. Doximity published a current Pro price in the bounded official-page review. Figure 1 and Sermo did not publish a paid member price in that pass, so those prices remain null. The archive provider rate-limited the near-cutoff lookup, which is recorded explicitly. Current observations were not backdated.
+## Part 2: Understanding the alternatives
+
+The competitor analysis was important because HIPPRA would not enter an empty market. Clinicians already had access to professional networks, case discussions, educational material, communication tools, and industry content.
+
+I compared HIPPRA with Doximity, Figure 1, and Sermo across free access, individual price, professional eligibility, case collaboration, expert interaction, secure communication, education, clinical-trial content, networking, enterprise offerings, administrative controls, institutional security, and support.
+
+| Product | Free access observed | Published individual price | Enterprise or commercial path |
+|---|---|---:|---|
+| HIPPRA | Yes, based on reconstruction evidence | No approved public price | Enterprise posture documented, price not approved |
+| Doximity | Yes | $24 per month for the current Pro offering | Contact sales for Enterprise |
+| Figure 1 | Yes | Not published in the official-page review | No enterprise price observed |
+| Sermo | Yes | Free verified membership, no paid member price observed | Commercial industry-insights offering |
+
+I kept unpublished prices null. I did not convert them to zero. The historical archive service rate-limited the near-cutoff lookup, so current observations are dated as current rather than being presented as June 2026 evidence.
 
 ![Competitor feature comparison](charts/competitor_feature_comparison.svg)
 
-## Assumptions and pricing scenarios
+The commercial implication was straightforward. HIPPRA could not rely on a low price alone. A paid plan needed a reason to exist, such as a stronger specialty workflow, expert access, enterprise administration, or another feature that users could not already get for free.
 
-No official HIPPRA price was approved in the source contract. I therefore treated every model price as a synthetic reconstruction value. Each assumption records three case values, provenance, rationale, confidence, effective date, and a synthetic flag. The ten scenarios change actual price, trial, conversion, packaging, feature access, or enterprise contract mechanics: current-tier baseline, lower entry, stronger premium, annual prepayment, expanded trial, freemium acquisition, specialty package, per-seat enterprise, platform-fee enterprise, and hybrid monetization.
+The full evidence table is available in the [competitor matrix](data/competitors/competitor_matrix.csv).
+
+## Part 3: Making uncertainty visible
+
+CMS data can tell me how many providers or hospitals are in a market. It cannot tell me HIPPRA's conversion rate, churn, customer acquisition cost, sales cycle, or contract value.
+
+Instead of burying guesses inside formulas, I created 38 assumptions with:
+
+- a definition and unit;
+- conservative, base, and growth values;
+- a source type and reference;
+- a rationale and confidence level;
+- an effective date;
+- a flag identifying synthetic reconstruction values.
+
+The assumptions cover individual acquisition, trials, paid conversion, reactivation, churn, upgrades, downgrades, plan mix, monthly prices, annual discounts, payment processing, marketing, enterprise leads, qualification, proposals, win rate, sales-cycle length, implementation delay, seats, contract fees, expansion, cloud cost, support, onboarding, commission, and fixed operating expenses.
+
+No official HIPPRA price was approved in the source material. Prices in this model are therefore scenario inputs, not company facts. The complete register is in [`data/commercial/assumptions.csv`](data/commercial/assumptions.csv).
+
+## Part 4: Testing ten commercial strategies
+
+A pricing scenario changes the offer. A forecast case changes how well the business performs. I kept those ideas separate so that the same offer could be tested under weak, expected, and strong operating conditions.
+
+| Scenario | What changes | Question being tested |
+|---|---|---|
+| Current-tier baseline | Three individual tiers plus hybrid enterprise pricing | What happens under the starting structure? |
+| Lower entry tier | Lower individual and enterprise entry prices with a conversion lift | Does easier entry create enough volume to offset the lower price? |
+| Stronger premium pricing | Higher prices and more premium-plan allocation | Can stronger packaging support more revenue with fewer conversions? |
+| Annual prepayment | A 20 percent annual discount | Does upfront commitment improve conversion and retention economics? |
+| Expanded free trial | Trial increases from 30 to 60 days | Does more evaluation time improve paid conversion? |
+| Freemium acquisition | Free core networking with paid workflow features | Can a larger top of funnel feed paid plans? |
+| Specialty-focused package | Specialty rooms and expert workflows with higher conversion and premium mix | Does a narrower value proposition perform better? |
+| Enterprise per-seat pricing | Enterprise revenue comes from covered seats | Does usage-linked pricing scale better? |
+| Enterprise platform fee | Enterprise revenue comes from a flat platform fee | Is predictable account pricing more useful than seat billing? |
+| Hybrid monetization | Individual subscriptions plus seat and platform revenue | Can the business balance individual and enterprise income? |
+
+The scenario definitions and their exact modifiers are in [`data/commercial/pricing_scenarios.csv`](data/commercial/pricing_scenarios.csv).
 
 ![Ten pricing scenarios](charts/ten_scenario_comparison.svg)
 
-## How the 36 month forecasts work
+## How the forecast works
 
-Each of the ten pricing scenarios runs under conservative, base, and growth cases, producing 30 combinations and exactly 1,080 scenario-case-month rows. The individual roll forward tracks beginning subscribers, leads, trials, new paid subscribers, reactivations, churn, upgrades, downgrades, plan allocation, ending subscribers, and plan-level recurring revenue. The enterprise roll forward tracks leads, qualified opportunities, proposals, sales and implementation lags, new clients, renewals, churn, active clients, seats, recurring revenue, and one-time implementation fees.
+Each of the ten scenarios runs under three cases:
 
-For the current-tier base reconstruction, total 36 month modeled revenue is $1,864,227, month 36 MRR is $118,862, month 36 paid subscribers are 1,272, and month 36 enterprise clients are 25.3. These are scenario outputs, not observed company performance. Among base-case strategies, Specialty-focused package produces the highest modeled 36 month revenue at $2,450,728.
+- **Conservative:** weaker acquisition, conversion, retention, enterprise sales, and cost efficiency.
+- **Base:** the central synthetic assumptions used for comparison.
+- **Growth:** stronger acquisition, conversion, retention, enterprise sales, and cost efficiency.
+
+That produces 30 scenario-case combinations, 36 months for each combination, and 1,080 monthly summary rows.
+
+The individual model follows this monthly movement:
+
+```text
+ending subscribers = beginning subscribers
+                   + new paid subscribers
+                   + reactivated subscribers
+                   - churned subscribers
+```
+
+Subscribers are then allocated across Basic, Professional, and Premium plans. Monthly recurring revenue is calculated from plan membership and effective monthly price.
+
+The enterprise model follows leads through qualification, proposals, sales-cycle lag, wins, implementation delay, activation, renewal, and churn. The pricing calculation changes depending on whether the scenario uses seats, a platform fee, or both.
+
+One-time implementation fees remain separate from MRR. This prevents a large implementation payment from making recurring revenue look stronger than it is.
+
+The model also calculates ARR, ARPU, CAC, approximate LTV, contribution margin, operating result, cumulative operating result, revenue mix, monthly break-even, and cumulative break-even.
+
+The forecast logic is in [`sql/04_forecast.sql`](sql/04_forecast.sql), and the monthly results are in [`data/forecast/monthly_summary.csv`](data/forecast/monthly_summary.csv).
+
+## What the model actually showed
+
+For the current-tier base scenario:
+
+- 36-month modeled revenue: **$1,864,227**
+- Month 36 MRR: **$118,862**
+- Month 36 paid subscribers: **1,272**
+- Month 36 active enterprise clients: **25.3 expected clients**
+- First monthly operating break-even: **month 30**
+- Cumulative 36-month operating result: **-$1,202,667**
+
+The enterprise client number is an expected value produced by pipeline probabilities. It does not mean the business can sign a fraction of a hospital.
+
+The specialty-focused package generated the highest base-case revenue:
+
+- 36-month modeled revenue: **$2,450,728**
+- Month 36 MRR: **$154,675**
+- Month 36 paid subscribers: **1,609**
+- First monthly operating break-even: **month 24**
+- Cumulative 36-month operating result: **-$666,089**
+
+This was the most important result. The scenario with the highest revenue still did not recover all accumulated operating losses within 36 months. A better offer improved the picture, but pricing alone did not solve the economics.
 
 ![Conservative, base, and growth forecast](charts/three_case_forecast.svg)
 
-## Sensitivity and recommendation
+## Sensitivity and business interpretation
 
-The largest absolute revenue movements in the one-variable-at-a-time tests are trial to paid conversion rate (+12.1%), trial to paid conversion rate (-12.1%), basic monthly list price (+12.1%). This points to a practical order of operations: validate acquisition and retention behavior before treating any high-price forecast as decision-ready, run a controlled pilot to estimate conversion and churn, and negotiate enterprise packaging only after sales-cycle and contract-size evidence exists.
+I varied one major assumption at a time around the current-tier base case.
+
+- A 20 percent change in trial-to-paid conversion moved 36-month revenue by about 12.1 percent.
+- A 20 percent change in the modeled individual price produced a similar 12.1 percent revenue movement.
+- Higher individual lead growth increased revenue by about 8.8 percent.
+- A 20 percent change in enterprise win rate moved revenue by about 7.9 percent.
+- Lower churn improved modeled revenue, while a longer sales cycle delayed enterprise revenue.
+- Fixed operating expense did not change revenue, but it changed the operating loss directly.
 
 ![Sensitivity ranking](charts/sensitivity_ranking.svg)
 
-## Limitations
+My recommendation from the reconstruction would be:
 
-This is an independent technical reconstruction. CMS billing data does not cover all addressable clinicians. Facility ID is not always the same as a physical campus or health system. Competitor pages can change, and the historical archive lookup was unavailable during the bounded evidence pass. HIPPRA prices and most commercial inputs are synthetic scenarios because approved company values were unavailable. The SQL Server Linux image ran in an x86-64 development VM on Apple silicon, which is not presented as a production-supported Microsoft deployment.
+1. Validate conversion and churn before treating any price as settled.
+2. Keep an accessible entry option, but give the paid tiers a specific reason to exist.
+3. Test the specialty-focused offer with real users before making it the main package.
+4. Keep individual and enterprise pricing separate because the buying process and economics are different.
+5. Track the actual enterprise funnel from lead to implementation. Win rate and sales-cycle timing materially affect the forecast.
+6. Replace synthetic inputs with observed funnel, billing, retention, and pipeline data as soon as they become available.
 
-## Reproduce the analysis
+The full sensitivity output is in [`data/forecast/sensitivity_results.csv`](data/forecast/sensitivity_results.csv).
+
+## Analytical controls
+
+I built the project in Microsoft SQL Server using seven schemas:
+
+| Schema | Purpose |
+|---|---|
+| `raw` | Exact provider and hospital source columns |
+| `stg` | Parsed identifiers, professions, specialties, states, locations, and missingness flags |
+| `ref` | State, specialty, and hospital reference mappings |
+| `mart` | Provider and hospital market summaries |
+| `commercial` | Competitor evidence, assumptions, and pricing scenarios |
+| `forecast` | Individual, enterprise, plan-level, summary, and sensitivity results |
+| `qa` | Executed-script evidence and validation results |
+
+The release checks confirm that:
+
+- provider and hospital identifiers remain text;
+- all 81 provider and 38 hospital columns were loaded;
+- provider and hospital counts match the pinned releases;
+- provider and hospital markets remain separate;
+- missing values were not replaced with zero;
+- market transformations did not multiply rows;
+- exactly ten scenarios and three forecast cases exist;
+- all 30 combinations contain months 1 through 36;
+- subscriber and enterprise roll-forwards reconcile;
+- plan mix equals 100 percent;
+- rate assumptions remain between zero and one;
+- recurring and one-time revenue remain separate;
+- no subscriber, enterprise-client, or MRR balance becomes negative;
+- competitor evidence is dated and unpublished prices remain null;
+- the public repository contains no raw CMS data, internal source documents, credentials, or local file paths.
+
+Every clause in the resume bullet has a saved acceptance test in [`RESUME_BULLET_CERTIFICATION.json`](RESUME_BULLET_CERTIFICATION.json). The underlying results are available in [`qa/qa_test_results.csv`](qa/qa_test_results.csv).
+
+## What is factual and what is modeled
+
+| Evidence type | What belongs in it |
+|---|---|
+| Internship context | My role, the HIPPRA commercial problem, and the analytical responsibilities described in the resume bullet |
+| Observed public data | CMS provider and hospital files, their row counts, and dated official competitor information |
+| Reconstructed implementation | The SQL Server database design, transformation rules, market definitions, scenario engine, forecast model, charts, and QA |
+| Synthetic assumptions | HIPPRA prices, conversion, churn, plan mix, customer acquisition, enterprise win rate, sales cycle, contract size, and costs |
+| Modeled outputs | Subscribers, clients, MRR, revenue, operating results, and break-even timing generated from the synthetic assumptions |
+
+The revenue forecasts are not historical company results, approved budgets, or claims about revenue HIPPRA earned. They are structured tests of what could happen if the stated assumptions were true.
+
+## Reproducing the project
 
 1. Install Docker, SQL Server 2022 Developer, Python 3, Git, and the GitHub CLI.
-2. Copy `config/project.example.json` to a private local configuration and point it to the pinned CMS files.
-3. Store the SQL Server password outside the repository.
-4. Run `src/runner.py preflight`, then `src/runner.py run`.
-5. Review `RESUME_BULLET_CERTIFICATION.json` and the machine-readable QA before using the resume claim.
+2. Copy [`config/project.example.json`](config/project.example.json) to a private `config/project.json`.
+3. Point the private configuration to the pinned provider and hospital CSV files.
+4. Store the SQL Server password outside the repository.
+5. Run `python3 src/runner.py preflight`.
+6. Run `python3 src/runner.py run`.
+7. Review the QA output and resume-bullet certification before using any result.
 
-## Evidence labels
-
-Internship facts describe my responsibility and the business question. Observed public data includes the pinned CMS snapshots and dated official competitor pages. Reconstructed implementation includes the SQL Server schemas, mappings, scenario engine, QA, and publication workflow in this repository. Synthetic assumptions are clearly marked and must not be described as actual HIPPRA performance, approved prices, or company outcomes.
+The source registry contains file names, release periods, checksums, schemas, sizes, and retrieval-timestamp status without publishing private local paths: [`data/source_registry.json`](data/source_registry.json).

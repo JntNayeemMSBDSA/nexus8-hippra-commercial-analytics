@@ -99,11 +99,11 @@
       "test": "no_file_over_95mb"
     },
     {
-      "observed_bytes": 451788,
+      "observed_bytes": 467894,
       "passed": true,
       "test": "repository_under_100mb"
     }
   ],
-  "repository_bytes": 451788,
+  "repository_bytes": 467894,
   "status": "PASS"
 }

@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-08-11T04:55:19+00:00",
+  "created_at_utc": "2026-08-11T05:04:51+00:00",
   "files": [
     {
       "path": "METHODOLOGY.md",
@@ -8,8 +8,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "a8f5c31966aa73d47ba2b2ff69bceccfc389e069e621ccf7e421998b33871f80",
-      "size_bytes": 7822
+      "sha256": "fcac5d75bf4c90322d91ef8227cacd712838d5c78bce7534b8b7c870c7000211",
+      "size_bytes": 18034
     },
     {
       "path": "RESUME_BULLET_CERTIFICATION.json",
@@ -188,7 +188,7 @@
     },
     {
       "path": "qa/repository_verification.json",
-      "sha256": "e3c6684c717cd6d7c9a37f1033c4c04f4ff01154536f758d9da29c220dabdf0c",
+      "sha256": "bcf729856aaacb3b2012c3b7fef5f1325cda1fc2b49892446cd01d91e91fdbf1",
       "size_bytes": 2281
     },
     {
@@ -210,6 +210,11 @@
       "path": "sql/04_forecast.sql",
       "sha256": "181f9aeda3d1496c66ffd57bc4432d3255bcf10e10b31249b80b7d5bdf0383a2",
       "size_bytes": 20559
+    },
+    {
+      "path": "src/__pycache__/repository_verifier.cpython-313.pyc",
+      "sha256": "39debc567a3866193a93a78b6fc97d15e14c2457e1504bcd57a6600a86000c0f",
+      "size_bytes": 5894
     },
     {
       "path": "src/repository_verifier.py",
